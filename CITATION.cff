@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this version of the TechDep dataset."
+type: dataset
+title: "TechDep Technology Dependency Database"
+authors:
+  - family-names: Vardanian
+    given-names: Areg
+    orcid: "https://orcid.org/0009-0004-3479-6358"
+version: "28"
+date-released: 2026-12-19
+license: CC-BY-4.0
+url: "https://techdep.org/data/v28/techdep-en.csv"
