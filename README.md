@@ -19,6 +19,6 @@ Status codes distinguish active as reported, ended, planned, event, documented o
 
 ## Cite
 
-Vardanian, A. (2026). *TechDep Technology Dependency Database* (v28) [Data set]. TechDep. https://techdep.org/data/v28/techdep-en.csv
+Vardanian, A. (2026). *TechDep Technology Dependency Database* (v28) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25400120
 
 Use CITATION.cff or techdep.bib. See LICENSE.md for attribution and third-party exclusions. SHA256SUMS covers this release.

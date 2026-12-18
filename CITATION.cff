@@ -7,6 +7,8 @@ authors:
     given-names: Areg
     orcid: "https://orcid.org/0009-0004-3479-6358"
 version: "28"
+doi: "10.5281/zenodo.25400120"
+repository-code: "https://github.com/aregvarda/techdep-data"
 date-released: 2026-12-19
 license: CC-BY-4.0
 url: "https://techdep.org/data/v28/techdep-en.csv"
