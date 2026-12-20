@@ -1,0 +1,44 @@
+{
+  "active_undated": 270,
+  "audit": {
+    "direct": 4791,
+    "review": 87,
+    "screen": 494
+  },
+  "category": {
+    "Corporate": 712,
+    "Data": 171,
+    "Infrastructure": 2007,
+    "Public sector": 989,
+    "Services": 1493
+  },
+  "dated_access": {
+    "index": 376,
+    "page": 4360,
+    "record": 55
+  },
+  "dated_checks": 4791,
+  "end_years": 71,
+  "entities": 1131,
+  "eu_scope": {
+    "internal": 712,
+    "inward": 659,
+    "mixed": 111,
+    "outside": 3524,
+    "outward": 366
+  },
+  "main_urls": 3151,
+  "public_profiles": 1098,
+  "records": 5372,
+  "start_years": 298,
+  "status": {
+    "active": 426,
+    "documented": 2585,
+    "ended": 71,
+    "event": 1830,
+    "planned": 444,
+    "source": 16
+  },
+  "time_coverage": 3580,
+  "undated_checks": 581
+}

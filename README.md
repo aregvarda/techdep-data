@@ -1,24 +1,21 @@
-# TechDep Technology Dependency Database · v28
+# TechDep Technology Dependency Database, version 44
 
-Areg Vardanian · 19 December 2026 · [Website](https://techdep.org) · [Methods](https://techdep.org/methodology) · [EU network](https://techdep.org/eu)
+Areg Vardanian, published on techdep.org on 20 December 2026.
+Cite this specific release at https://doi.org/10.5281/zenodo.25464462.
+The series DOI https://doi.org/10.5281/zenodo.25400119 resolves to the latest version.
 
-## Reproduce the release
+## Reproduce the results
 
-Run `python3 verify.py` in this directory using Python 3.8 or later. This checks IDs and joins and reproduces the coverage and selected article calculations offline. It cannot verify current operations or substitute for reading the sources.
+Extract the ZIP, change into TechDep-v44 and run `python3 verify.py` with Python 3.8 or newer. No packages or network access are required. The script checks the file digests, verifies record IDs and subsets, recomputes coverage from the English CSV and reproduces selected calculations. It cannot verify current source availability or the truth of claims.
 
-- **techdep-en.csv** contains one row per documented claim between two profiles. Multiple rows can describe one transaction. Other languages share the same record IDs. Never combine languages to count relationships.
-- **research.csv** gives the relationships used by the five briefs. Join by record_id to **observations.csv** for article measurements. Version 2.3.3 dates one connector release. The US$200m equity proposal is included in the US$600m package. A warrant ceiling is a conditional right. The Childress MW values refer to the same campus. Usage ratios are aggregate comparisons across firms from OpenAI's own analysis. TD-0001 links the product to its developer and supplies context only. Each metric has its own source. Firm identities and productivity changes cannot be inferred.
-- **eu.csv** counts each relationship once using the 27 member countries at publication plus code EU for supranational actors. Provider geography outside and recipient inside gives inward, the reverse gives outward. Internal requires both sides wholly in scope. Mixed or missing geography stays separate. Counts measure coverage, including regulation, historical events and plans. They are unsuitable as dependence scores.
-- **review-queue.csv** contains all rows with an empty checked field. Active labels in this file are historical classifications pending review. Restricting to dated checks still requires reading the cited passage and consulting later evidence for a current claim.
+## Files and interpretation
 
-## Reading the fields
+- techdep-en.csv contains 5,372 directed relationship records. A row is evidence for one specific claim. A plan or a past event does not imply an active dependency today. The sample is purposive and coverage differs by sector and country. Empty fields can mean unknown or inapplicable.
+- profiles.csv maps the 1,131 underlying entity IDs to 1,098 public profile IDs and URLs. The 33 nested public bodies remain separate in the source records.
+- codebook.md describes the main fields. counts.json gives expected totals for this release. Distinct source counts use exact main URLs. A check date records a review at a particular time.
+- review-queue.csv lists all 581 records without a check date. Machine matches are not verification. The 270 active claims without dated checks require further review.
+- eu.csv contains all non-outside rows under the EU rule in verify.py. EU includes the 27 member states and the EU itself. Mixed or missing geography is labelled mixed and is reported separately. This group alone cannot establish EU exposure.
+- research.csv is a many-to-many crosswalk of 55 links to 10 research briefs. It includes the three additional briefs without a dedicated research_url in the master CSV. Join on record_id. observations.csv contains the numerical inputs for selected calculations from five briefs. The selected examples do not reproduce every conclusion of the articles.
+- CITATION.cff and techdep.bib identify this version. LICENSE.md describes attribution and third-party rights. SHA256SUMS covers all files except itself.
 
-Use record_id as a join key, with provider_id and recipient_id for stable endpoints. Direction expresses the stated role. For public awards the authority points to the recipient. For multi-party agreements several participants may refer to a single instrument. Published dates belong to sources. Observation dates record the dated event or report, including notification dates. Start and end require independent temporal evidence. Dates may be precise to the year or month only. Scheduled fields are forecasts. Blank cells mean unknown or inapplicable.
-
-Status codes distinguish active as reported, ended, planned, event, documented observation and source only. The checked field dates an editorial review step, with access indicating what was available. A checked entry can rely on a registry or excerpt. Review_attempt includes machine searches. Machine_match records both names in a line (pair), across text (page), one name (partial), neither name (unresolved), or unavailable text. Machine_date_match compares date strings. These lexical tests use aliases and can produce false positives. They do not determine factual reliability. Status_review marks new observations or legacy active records awaiting review. Missing values may predate this field. See the online codebook for the remaining columns.
-
-## Cite
-
-Vardanian, A. (2026). *TechDep Technology Dependency Database* (v28) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25400120
-
-Use CITATION.cff or techdep.bib. See LICENSE.md for attribution and third-party exclusions. SHA256SUMS covers this release.
+See https://techdep.org/methodology for selection and verification procedures. Cite primary sources when using individual claims.
