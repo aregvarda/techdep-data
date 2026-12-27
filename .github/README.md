@@ -1,25 +1,22 @@
-# [TechDep (Technology Dependency Atlas)](https://techdep.org/)
+# TechDep (Technology Dependency Atlas)
 
-Who owns a technology provider? Which firms supply a product, and which public institutions have invested in it? TechDep connects each recorded relationship to its source. You can [search the database](https://techdep.org/database), [read the methodology](https://techdep.org/methodology) or explore [research briefs](https://techdep.org/research).
+TechDep documents ownership, financing, procurement and supply relationships between technology companies, products and public institutions. Areg Vardanian maintains the project. Each relationship has a source. The presence of a relationship alone does not establish dependence.
 
-## Version 51 · 25 December 2026
+[Explore the database](https://techdep.org/database) · [Methods](https://techdep.org/methodology) · [Research briefs](https://techdep.org/research)
 
-[Download the research archive (ZIP, 5.88 MB)](https://zenodo.org/records/25615488/files/TechDep-v51-research.zip?download=1) · [Zenodo record](https://doi.org/10.5281/zenodo.25615488) · [All archived versions](https://doi.org/10.5281/zenodo.25400119)
+## Version 71 · 27 December 2026
 
-The archive contains 7,134 directed records across 2,258 public profiles and 3,695 distinct main source URLs. A dated evidence check is available for 6,553 records. The database covers selected cases. An observed link alone cannot establish dependence on a supplier.
+8,631 directed records across 2,726 public profiles, with 4,555 distinct primary source URLs. Each of the ten language tables uses the same record IDs. The EU extract restores 412 records omitted from the prior export. It now contains 2,460 records. Sector subsets may overlap.
 
-1. Extract the ZIP and run `python3 verify.py` with Python 3.8 or later. This checks file hashes, identifiers, profile joins and totals offline.
-2. Start with `techdep-en.csv` or one of the nine other language files. They cover the same records. Join by `record_id` to compare wording across languages.
-3. Match `provider_id` and `recipient_id` separately to `entity_id` in `profiles.csv`. Check the status before counting an announcement or historical event as a current relationship. Field definitions are in `codebook.md`.
+- [Download version 71 in ten languages (ZIP)](https://techdep.org/data/v71/TechDep-v71.zip)
+- [Verify the archive with Python](https://techdep.org/data/v71/verify.py)
+- [English CSV for this release](https://techdep.org/data/v71/techdep-en.csv) · [Current English CSV](https://techdep.org/data/latest/techdep-en.csv)
+- [Repository guide](https://github.com/aregvarda/techdep-data/blob/main/README.md) · [Field definitions](https://github.com/aregvarda/techdep-data/blob/main/codebook.md)
+
+Run `python3 verify.py` from the repository root for the English files. To verify the multilingual ZIP, download the separate archive checker above into the same folder as the ZIP. Article downloads refer to the release used by each author. The 900 automated follow-up checks in this release are screening results. They do not establish that a relationship remains active.
 
 ## Cite the data
 
-Vardanian, A. (2026). *TechDep (Technology Dependency Atlas)* (Version 51) [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25615488](https://doi.org/10.5281/zenodo.25615488)
+Vardanian, A. (2026). *TechDep (Technology Dependency Atlas)*, version 71. [Dataset](https://techdep.org/data/v71/TechDep-v71.zip). CC BY 4.0.
 
-Use the citation files inside the downloaded archive for version 51. The data and original documentation are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See LICENSE.md for attribution and third-party rights.
-
-## Earlier releases
-
-The files in the repository root, including the GitHub citation file and checksums, reproduce [version 44](https://doi.org/10.5281/zenodo.25464462) with 5,372 records. Its [replication instructions](https://github.com/aregvarda/techdep-data/blob/main/README.md) remain available. The [first archived version, 28](https://doi.org/10.5281/zenodo.25400120), has its own DOI.
-
-[Areg Vardanian](https://aregvardanian.com/#techdep) · [ORCID](https://orcid.org/0009-0004-3479-6358)
+[Archived versions on Zenodo](https://doi.org/10.5281/zenodo.25400119) · [Historical release 51](https://doi.org/10.5281/zenodo.25615488) · [GitHub releases](https://github.com/aregvarda/techdep-data/releases)
