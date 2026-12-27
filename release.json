@@ -1,0 +1,58 @@
+{
+  "version": 71,
+  "revision": "71.0",
+  "issued": "2026-12-27",
+  "records": 8631,
+  "previousRecords": 8631,
+  "added": 0,
+  "corrected": 10,
+  "profiles": 2726,
+  "entities": 3217,
+  "newProfiles": 0,
+  "newBodies": 0,
+  "languages": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "nl",
+    "sv",
+    "es",
+    "pt",
+    "tr",
+    "ru"
+  ],
+  "sourceURLs": 4555,
+  "checkedRecords": 8050,
+  "urls": 27590,
+  "eu": {
+    "mixed": 159,
+    "outward": 483,
+    "inward": 759,
+    "internal": 1059
+  },
+  "euRecords": 2460,
+  "sectorCounts": {
+    "semiconductors": 462,
+    "artificial-intelligence": 433,
+    "cloud-computing": 879,
+    "telecommunications": 176,
+    "cybersecurity": 50,
+    "fintech-payments": 316,
+    "space-technologies": 174,
+    "robotics": 27,
+    "consumer-electronics": 209,
+    "electric-mobility": 96
+  },
+  "statuses": {
+    "active": 426,
+    "event": 2808,
+    "planned": 650,
+    "documented": 4636,
+    "ended": 95,
+    "source": 16
+  },
+  "reviewQueue": 581,
+  "screenedPending": 900,
+  "articleRecordPairs": 129
+}

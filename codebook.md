@@ -1,4 +1,4 @@
-# TechDep v44 field definitions
+# TechDep v71 field definitions
 
 **record_id** — One ID per directed relationship. Blank values indicate missing or inapplicable information.
 
@@ -20,7 +20,7 @@
 
 **provider_id recipient_id** — Stable endpoint keys. Join each to entity_id in profiles.csv. A parent profile can contain several public bodies.
 
-**research_url** — A direct article reference when present. Use research.csv for complete coverage of the ten briefs.
+**research_url** — A direct article reference when present. Use research.csv for complete coverage of all 17 briefs.
 
 **review_attempt machine_match machine_date_match status_review** — Attempt date, automated matches and review flag. A name match alone cannot establish an active relationship.
 
@@ -30,15 +30,16 @@
 
 ## Categories and status counts
 
-- Corporate — 712
-- Data — 171
-- Infrastructure — 2007
-- Public sector — 989
-- Services — 1493
-
+- Corporate — 1269
+- Infrastructure — 3010
+- Data — 197
+- Services — 2308
+- Public sector — 1847
 - active — 426
-- documented — 2585
-- ended — 71
-- event — 1830
-- planned — 444
+- event — 2808
+- planned — 650
+- documented — 4636
+- ended — 95
 - source — 16
+
+See README.md for source checks, screening, historical observations, sector and EU selection rules.

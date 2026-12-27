@@ -1,12 +1,11 @@
 cff-version: 1.2.0
 message: "Please cite this release of the TechDep dataset."
 type: dataset
-title: "TechDep Technology Dependency Database"
+title: "TechDep (Technology Dependency Atlas)"
 authors:
   - family-names: Vardanian
     given-names: Areg
-version: "44"
-date-released: 2026-12-20
+version: "71"
+date-released: 2026-12-27
 license: CC-BY-4.0
-doi: "10.5281/zenodo.25464462"
-url: "https://techdep.org/database"
+url: "https://techdep.org/data/v71/TechDep-v71.zip"

@@ -1,0 +1,16 @@
+{
+  "input": "v49 curated project and product selections",
+  "additional": "For later records, include a listed product at either endpoint. For robotics also include fanuc or horizonrobot with robot, automat or driving in the English description. Sectors can overlap.",
+  "products": {
+    "semiconductors": "h100 blackwell snapdragon neoverse nanoic xeon trainium epyc instinct ryzen rubin graviton axioncpu cobalt smartsi graphipu",
+    "artificial-intelligence": "chat claude gemini bedrock rone qwen intelligence mlarge lechat vertex sagemaker copilot ms365cop aoai ernie apertus grokai dsv3 firefly jamba swfactory mimer pytorch",
+    "cloud-computing": "aws azure gcloud alicloud tencentcloud openshift bquery nebcloud stackit yacloud shakti awsmal azmy awshyd awsthai awsjak wavelength outposts matlas",
+    "telecommunications": "eenet starlink rassvet44 wavelength transcaspian btvoice sky5 bis1 o3b ses17 z6e z9c",
+    "cybersecurity": "falcon ksc fortigate sophfusion",
+    "fintech-payments": "payments upi paynow mir applepay gpay spay weixinpay alipayplus revpay vipps gcash bakong prompt duit duitnow qris kpayapp kqr kgold kpos hpay paypay mercadopago ukpay",
+    "space-technologies": "starlink rassvet44 bis1 o3b z9c amu6 ses17 z6e z6b z9 e80 e103 amu3 amu7",
+    "robotics": "isaac hyperion",
+    "consumer-electronics": "iphone nswitch2 xbox playstation jbl stationru nswitch",
+    "electric-mobility": "nbaas choco bjbat ceavw u07 u08 mona zar"
+  }
+}

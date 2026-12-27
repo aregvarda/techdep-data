@@ -1,21 +1,26 @@
-# TechDep Technology Dependency Database, version 44
+# TechDep (Technology Dependency Atlas) · version 71
 
-Areg Vardanian, published on techdep.org on 20 December 2026.
-Cite this specific release at https://doi.org/10.5281/zenodo.25464462.
-The series DOI https://doi.org/10.5281/zenodo.25400119 resolves to the latest version.
+Areg Vardanian · 27 December 2026 · https://techdep.org/database
+Dataset license CC BY 4.0. See LICENSE.md for attribution and limits on third-party material.
 
-## Reproduce the results
+The ten techdep-*.csv tables describe the same 8,631 directed records in different languages. Join by record_id. Counting translations as separate records inflates totals. The data cover selected examples. A link alone does not establish dependence.
 
-Extract the ZIP, change into TechDep-v44 and run `python3 verify.py` with Python 3.8 or newer. No packages or network access are required. The script checks the file digests, verifies record IDs and subsets, recomputes coverage from the English CSV and reproduces selected calculations. It cannot verify current source availability or the truth of claims.
+## Repository files
 
-## Files and interpretation
+The repository includes the English table and its supporting tables. Download [all ten languages](https://techdep.org/data/v71/TechDep-v71.zip) for the full release. For the [current English CSV](https://techdep.org/data/latest/techdep-en.csv) follow redirects. Cite a version when reproducing a result. Selected past versions are in the [Zenodo archive](https://doi.org/10.5281/zenodo.25400119).
 
-- techdep-en.csv contains 5,372 directed relationship records. A row is evidence for one specific claim. A plan or a past event does not imply an active dependency today. The sample is purposive and coverage differs by sector and country. Empty fields can mean unknown or inapplicable.
-- profiles.csv maps the 1,131 underlying entity IDs to 1,098 public profile IDs and URLs. The 33 nested public bodies remain separate in the source records.
-- codebook.md describes the main fields. counts.json gives expected totals for this release. Distinct source counts use exact main URLs. A check date records a review at a particular time.
-- review-queue.csv lists all 581 records without a check date. Machine matches are not verification. The 270 active claims without dated checks require further review.
-- eu.csv contains all non-outside rows under the EU rule in verify.py. EU includes the 27 member states and the EU itself. Mixed or missing geography is labelled mixed and is reported separately. This group alone cannot establish EU exposure.
-- research.csv is a many-to-many crosswalk of 55 links to 10 research briefs. It includes the three additional briefs without a dedicated research_url in the master CSV. Join on record_id. observations.csv contains the numerical inputs for selected calculations from five briefs. The selected examples do not reproduce every conclusion of the articles.
-- CITATION.cff and techdep.bib identify this version. LICENSE.md describes attribution and third-party rights. SHA256SUMS covers all files except itself.
+In this directory run `python3 verify.py` to validate the English files. The archive has a separate checker linked below. See [field definitions](codebook.md), release.json and counts.json. research.csv lists sources for each article–record pair. observations.csv is a legacy supplement to earlier briefs. It is not a complete table of current measurements.
 
-See https://techdep.org/methodology for selection and verification procedures. Cite primary sources when using individual claims.
+## Corrections
+
+No new record IDs. The 2,726 profile pages include additional public bodies. Use profiles.csv to map the 3,217 entities to public pages. The links resolve to the live website. Citation metadata and SHA256SUMS describe this fixed release. The archive is https://techdep.org/data/v71/TechDep-v71.zip and its checker is https://techdep.org/data/v71/verify.py. Keep the two files together and run python3 verify.py.
+
+The EU file now contains 2,460 records. It restores 412 records missing from the separate export in release 70. This is a coverage correction, not a change in Europe’s technology position. Split provider_countries and recipient_countries on |. Any EU or member country code qualifies. A party combining EU and non-EU codes makes the link mixed. Classify the remainder as internal, inward or outward from the EU perspective. Sector selections overlap. sector-membership.csv gives the complete mapping. sector-rules.json describes the product rules and prior curated selections. Each individual sector CSV is available at https://techdep.org/data/v71/sector/{sector}-{language}.csv.
+
+Article datasets remain tied to their historical releases. The attached article-records.csv maps 129 pairs across 17 articles and 127 records. Use it for all matches. research_url contains a single link for compatibility. Additional translations of older article excerpts reproduce their original fields where possible and use the localised descriptions from this release.
+
+## Evidence
+
+changes-v71.csv lists ten records with subsequent evidence or corrected event classification. The source and published fields identify the original document. Use period_note and period_sources for subsequent evidence. An observation can have month precision. A missing observation means the date is unknown. A launch is a historical event. A procurement award alone does not establish usage or expenditure. Contract ceilings, grants, loans and payments must be distinguished. A published offer does not prove a continuing service.
+
+review-queue.csv contains 581 records with no completed dated check. follow-up.csv lists 900 records still requiring manual review, including the 581. The screen on 27 December used public excerpts and case-insensitive name matching. both_names_in_excerpt requires both names of at least three normalized characters. excerpt_only indicates a text extract without that match. unresolved indicates no usable extract. alternate_official_page indicates a separate official release. This check does not verify claims or date of service. It never advances checked. An unresolved link may still work in a browser. Don't infer failure from missing evidence. Read the underlying source before interpreting a record.
