@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:dct="http://purl.org/dc/terms/"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:vcard="http://www.w3.org/2006/vcard/ns#">
+ <foaf:Agent rdf:about="https://techdep.org/#publisher">
+  <foaf:name xml:lang="sv">TechDep (Technology Dependency Atlas)</foaf:name>
+  <foaf:name xml:lang="en">TechDep (Technology Dependency Atlas)</foaf:name>
+  <foaf:homepage rdf:resource="https://techdep.org/"/>
+ </foaf:Agent>
+ <dcat:Catalog rdf:about="https://techdep.org/#catalog-se">
+  <dct:title xml:lang="sv">TechDep (Technology Dependency Atlas) – Sverige</dct:title>
+  <dct:description xml:lang="sv">Öppna data om dokumenterade teknikrelationer med anknytning till Sverige. Katalogen innehåller ett svenskspråkigt urval med källhänvisningar.</dct:description>
+  <dct:publisher rdf:resource="https://techdep.org/#publisher"/>
+  <foaf:homepage rdf:resource="https://techdep.org/"/>
+  <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SWE"/>
+  <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-30</dct:issued>
+  <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-30</dct:modified>
+  <dct:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/"/>
+  <dcat:dataset rdf:resource="https://techdep.org/#se-v71.3"/>
+ </dcat:Catalog>
+ <dcat:Dataset rdf:about="https://techdep.org/#se-v71.3">
+  <dct:title xml:lang="sv">Teknikrelationer med anknytning till Sverige, december 2026</dct:title>
+  <dct:title xml:lang="en">Technology relationships involving entities linked to Sweden, December 2026</dct:title>
+  <dct:description xml:lang="sv">Urvalet innehåller 247 dokumenterade relationer mellan företag, produkter och offentliga aktörer, bland annat Ericssons leveranser och Sveriges medverkan i LUMI. Varje rad anger relationens status och länkar till en källa. De 247 raderna hänvisar till 154 unika källadresser. Minst en part har landskoden SE. Koden anger inte var en affär ägde rum. Urvalet kommer från version 71.3 av TechDep (Technology Dependency Atlas). En planerad åtgärd kan sakna belägg för genomförande.</dct:description>
+  <dct:description xml:lang="en">A Swedish-language extract of 247 relationships with 154 distinct source URLs. At least one endpoint has the country code SE. This indicates affiliation and does not establish where a transaction occurred. Each row gives the status of the relationship and a source link. Plans are distinguished from reported events.</dct:description>
+  <dct:identifier>techdep-se-sv-v71.3</dct:identifier>
+  <dct:publisher rdf:resource="https://techdep.org/#publisher"/>
+  <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-30</dct:issued>
+  <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-30</dct:modified>
+  <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SWE"/>
+  <dct:spatial rdf:resource="http://publications.europa.eu/resource/authority/country/SWE"/>
+  <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+  <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/TECH"/>
+  <dcat:keyword xml:lang="sv">digital infrastruktur</dcat:keyword>
+  <dcat:keyword xml:lang="sv">leverantörer</dcat:keyword>
+  <dcat:keyword xml:lang="sv">informationsteknik</dcat:keyword>
+  <dcat:contactPoint>
+   <vcard:Organization>
+    <vcard:fn xml:lang="sv">TechDep (Technology Dependency Atlas)</vcard:fn>
+    <vcard:hasURL rdf:resource="https://techdep.org/"/>
+    <vcard:hasEmail rdf:resource="mailto:vardanian@techdep.org"/>
+   </vcard:Organization>
+  </dcat:contactPoint>
+  <dcat:landingPage rdf:resource="https://github.com/aregvarda/techdep-data/tree/main/country-extracts-v71.3"/>
+  <foaf:page rdf:resource="https://techdep.org/methodology"/>
+  <dct:source rdf:resource="https://techdep.org/data/v71.3/techdep-sv.csv"/>
+  <dcat:distribution rdf:resource="https://techdep.org/#se-sv-csv-v71.3"/>
+ </dcat:Dataset>
+ <dcat:Distribution rdf:about="https://techdep.org/#se-sv-csv-v71.3">
+  <dct:title xml:lang="sv">Svenskt urval i CSV-format, version 71.3</dct:title>
+  <dct:description xml:lang="sv">247 rader med 26 kolumner. Filen är kodad i UTF-8 och fälten avgränsas med kommatecken.</dct:description>
+  <dcat:accessURL rdf:resource="https://github.com/aregvarda/techdep-data/blob/main/country-extracts-v71.3/techdep-se-sv-v71.3.csv"/>
+  <dcat:downloadURL rdf:resource="https://raw.githubusercontent.com/aregvarda/techdep-data/main/country-extracts-v71.3/techdep-se-sv-v71.3.csv"/>
+  <dct:license rdf:resource="http://creativecommons.org/licenses/by/4.0/"/>
+  <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+  <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+  <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">103509</dcat:byteSize>
+ </dcat:Distribution>
+</rdf:RDF>
