@@ -1,45 +1,46 @@
 {
-  "active_undated": 270,
+  "active_undated": 0,
   "article_pairs": 129,
   "audit": {
-    "direct": 8050,
+    "direct": 8114,
     "review": 87,
     "screen": 494
   },
   "category": {
     "Corporate": 1269,
     "Data": 197,
-    "Infrastructure": 3010,
-    "Public sector": 1847,
-    "Services": 2308
+    "Infrastructure": 3013,
+    "Public sector": 1907,
+    "Services": 2309
   },
   "dated_access": {
     "": 713,
     "index": 511,
-    "page": 6587,
-    "record": 239
+    "page": 7189,
+    "record": 239,
+    "unavailable": 43
   },
-  "dated_checks": 8050,
+  "dated_checks": 8695,
   "end_years": 93,
-  "entities": 3217,
+  "entities": 3323,
   "eu_scope": {
-    "internal": 1059,
-    "inward": 759,
+    "internal": 1105,
+    "inward": 760,
     "mixed": 159,
-    "outside": 6171,
+    "outside": 6188,
     "outward": 483
   },
-  "main_urls": 4555,
-  "public_profiles": 2726,
-  "records": 8631,
+  "main_urls": 4619,
+  "public_profiles": 2794,
+  "records": 8695,
   "start_years": 298,
   "status": {
-    "active": 426,
-    "documented": 4636,
+    "active": 417,
+    "documented": 4644,
     "ended": 95,
-    "event": 2808,
+    "event": 2873,
     "planned": 650,
     "source": 16
   },
-  "version": 71
+  "version": 72
 }

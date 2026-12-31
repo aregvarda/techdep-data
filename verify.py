@@ -19,4 +19,22 @@ if len(read("eu.csv")) != release["euRecords"]:
 pairs = read("research.csv")
 if len(pairs) != release["articleRecordPairs"] or any(row["record_id"] not in keys for row in pairs):
     raise ValueError("article links")
-print("TechDep", release["version"], len(keys), "unique records,", len(pairs), "article links. Checks passed.")
+profiles = read("profiles.csv")
+people = {x["entity_id"]:x["profile_id"] for x in profiles}
+if len(people) != len(profiles) or len(people) != release["entities"] or len(set(people.values())) != release["profiles"]:
+    raise ValueError("profile counts")
+if not all(x["provider_id"] in people and x["recipient_id"] in people for x in rows):
+    raise ValueError("endpoint")
+for name in ["origins.csv","evidence.csv"]:
+    table = read(name)
+    if {r["record_id"] for r in table} != keys or len(table) != len(rows):
+        raise ValueError(name)
+evidence = read("evidence.csv")
+checks = read("comparisons.csv")
+if {r["record_id"] for r in checks} != {r["record_id"] for r in evidence if r["comparison_date"]} or len(checks) != release["comparisons"]:
+    raise ValueError("comparison IDs")
+if len({r["source"] for r in rows}) != release["sourceURLs"]:
+    raise ValueError("source count")
+if sum(r["first_observed_release"] == str(release["version"]) for r in evidence) != release["added"]:
+    raise ValueError("new records")
+print("TechDep", release["version"], len(keys), "unique records,",len(people),"entities,",len(pairs),"article links. Checks passed.")

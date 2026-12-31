@@ -1,4 +1,4 @@
-# TechDep v71 field definitions
+# TechDep v72 field definitions
 
 **record_id** — One ID per directed relationship. Blank values indicate missing or inapplicable information.
 
@@ -31,15 +31,15 @@
 ## Categories and status counts
 
 - Corporate — 1269
-- Infrastructure — 3010
+- Infrastructure — 3013
 - Data — 197
-- Services — 2308
-- Public sector — 1847
-- active — 426
-- event — 2808
+- Services — 2309
+- Public sector — 1907
+- active — 417
+- event — 2873
 - planned — 650
-- documented — 4636
+- documented — 4644
 - ended — 95
 - source — 16
 
-See README.md for source checks, screening, historical observations, sector and EU selection rules.
+See README.md for evidence checks, source history, sector and EU selection rules.
